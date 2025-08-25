@@ -1,0 +1,78 @@
+<mxfile host="Electron" modified="2025-08-25T20:49:52.493Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.2.5 Chrome/120.0.6099.109 Electron/28.1.0 Safari/537.36" etag="WKOL0tU62zwgzrd4Gk_Y" version="24.2.5" type="device">
+  <diagram name="Context Diagram" id="usai8tf4nSTKlWP0cUcq">
+    <mxGraphModel dx="4870" dy="3247" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n3VWoYOfAjgFqJHZvHZS-12" value="Система цифрового открытия депозитов - Контейнеры" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="300" y="20" width="300" height="30" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Система цифрового открытия депозитов" c4Type="Software System" c4Description="" id="n3VWoYOfAjgFqJHZvHZS-13">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1" parent="1">
+            <mxGeometry x="150" y="110" width="600" height="400" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Клиент" c4Type="Person" c4Description="" id="n3VWoYOfAjgFqJHZvHZS-14">
+          <mxCell style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1" parent="1">
+            <mxGeometry x="50" y="200" width="80" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Сотрудник" c4Type="Person" c4Description="" id="n3VWoYOfAjgFqJHZvHZS-15">
+          <mxCell style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1" parent="1">
+            <mxGeometry x="50" y="350" width="80" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Сайт банка" c4Type="Container" c4Description="React.js + PHP" c4Technology="Web Application" id="n3VWoYOfAjgFqJHZvHZS-16">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#3D7FB1;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#366E9C;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1" parent="1">
+            <mxGeometry x="200" y="150" width="180" height="80" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Интернет-банк" c4Type="Container" c4Description="ASP.NET MVC 4.5" c4Technology="Web Application" id="n3VWoYOfAjgFqJHZvHZS-17">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#3D7FB1;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#366E9C;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1" parent="1">
+            <mxGeometry x="200" y="300" width="180" height="80" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="API Gateway" c4Type="Container" c4Description=".NET Core" c4Technology="API Application" id="n3VWoYOfAjgFqJHZvHZS-18">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#3D7FB1;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#366E9C;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1" parent="1">
+            <mxGeometry x="450" y="150" width="150" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Сервис депозитов" c4Type="Container" c4Description="Java Spring Boot" c4Technology="Backend Service" id="n3VWoYOfAjgFqJHZvHZS-19">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#3D7FB1;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#366E9C;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1" parent="1">
+            <mxGeometry x="450" y="250" width="150" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Сервис ставок" c4Type="Container" c4Description="Java Spring Boot" c4Technology="Backend Service" id="n3VWoYOfAjgFqJHZvHZS-20">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#3D7FB1;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#366E9C;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1" parent="1">
+            <mxGeometry x="450" y="350" width="150" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="База данных" c4Type="Container" c4Description="MS SQL Server" c4Technology="Database" id="n3VWoYOfAjgFqJHZvHZS-21">
+          <mxCell style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;fillColor=#3D7FB1;fontColor=#ffffff;strokeColor=#366E9C;align=center;" vertex="1" parent="1">
+            <mxGeometry x="650" y="250" width="120" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="АБС" c4Type="Software System" c4Description="" id="n3VWoYOfAjgFqJHZvHZS-22">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1" parent="1">
+            <mxGeometry x="650" y="150" width="120" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="СМС-шлюз" c4Type="Software System" c4Description="" id="n3VWoYOfAjgFqJHZvHZS-23">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1" parent="1">
+            <mxGeometry x="650" y="350" width="120" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="n3VWoYOfAjgFqJHZvHZS-24" value="Использует" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="n3VWoYOfAjgFqJHZvHZS-14" target="n3VWoYOfAjgFqJHZvHZS-16" />
+        <mxCell id="n3VWoYOfAjgFqJHZvHZS-25" value="Использует" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="n3VWoYOfAjgFqJHZvHZS-14" target="n3VWoYOfAjgFqJHZvHZS-17" />
+        <mxCell id="n3VWoYOfAjgFqJHZvHZS-26" value="Использует" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="n3VWoYOfAjgFqJHZvHZS-15" target="n3VWoYOfAjgFqJHZvHZS-17" />
+        <mxCell id="n3VWoYOfAjgFqJHZvHZS-27" value="REST API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="n3VWoYOfAjgFqJHZvHZS-16" target="n3VWoYOfAjgFqJHZvHZS-18" />
+        <mxCell id="n3VWoYOfAjgFqJHZvHZS-28" value="REST API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="n3VWoYOfAjgFqJHZvHZS-17" target="n3VWoYOfAjgFqJHZvHZS-18" />
+        <mxCell id="n3VWoYOfAjgFqJHZvHZS-29" value="REST API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="n3VWoYOfAjgFqJHZvHZS-18" target="n3VWoYOfAjgFqJHZvHZS-19" />
+        <mxCell id="n3VWoYOfAjgFqJHZvHZS-30" value="REST API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="n3VWoYOfAjgFqJHZvHZS-18" target="n3VWoYOfAjgFqJHZvHZS-20" />
+        <mxCell id="n3VWoYOfAjgFqJHZvHZS-31" value="JDBC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="n3VWoYOfAjgFqJHZvHZS-19" target="n3VWoYOfAjgFqJHZvHZS-21" />
+        <mxCell id="n3VWoYOfAjgFqJHZvHZS-32" value="Kafka" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="n3VWoYOfAjgFqJHZvHZS-19" target="n3VWoYOfAjgFqJHZvHZS-22" />
+        <mxCell id="n3VWoYOfAjgFqJHZvHZS-33" value="HTTP" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="n3VWoYOfAjgFqJHZvHZS-19" target="n3VWoYOfAjgFqJHZvHZS-23" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
