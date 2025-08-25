@@ -1,0 +1,110 @@
+<mxfile host="Electron" modified="2025-08-25T20:13:07.964Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.2.5 Chrome/120.0.6099.109 Electron/28.1.0 Safari/537.36" etag="_sDN7oSGn80M2H5aEv3a" version="24.2.5" type="device">
+  <diagram name="Страница 1" id="GsLle6IYKKm-6GJNC2MM">
+    <mxGraphModel dx="2389" dy="909" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-1" value="Схема интеграции приложений для процесса открытия депозита" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="300" y="20" width="300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-2" value="Клиент" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="635" y="100" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-3" value="Сотрудник отделения\n(Фронт-офис)" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="475" y="230" width="40" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-4" value="Сотрудник\nдепозитного\nбэк-офиса" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry y="710" width="40" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-5" value="Сотрудник\nкредитного\nбэк-офиса" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="20" y="520" width="40" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-6" value="Сотрудник\nкол-центра" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="910" y="320" width="40" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-7" value="АБС" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;" vertex="1" parent="1">
+          <mxGeometry x="395" y="1070" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-8" value="Система\nкол-центра" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="760" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-9" value="СМС-шлюз" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="1050" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-10" value="Excel + Email" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="150" y="870" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-11" value="1. Звонок с вопросом о депозите" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="X8o4cGhYfXcVZGWHw0Np-2" target="X8o4cGhYfXcVZGWHw0Np-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-12" value="2. Создание обращения" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="X8o4cGhYfXcVZGWHw0Np-6" target="X8o4cGhYfXcVZGWHw0Np-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-13" value="3. Передача обращения в АБС" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="X8o4cGhYfXcVZGWHw0Np-8" target="X8o4cGhYfXcVZGWHw0Np-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-14" value="4. Обработка заявки, определение ставки" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="X8o4cGhYfXcVZGWHw0Np-4" target="X8o4cGhYfXcVZGWHw0Np-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="1020" />
+              <mxPoint x="435" y="1020" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-15" value="5. Отправка СМС-уведомления клиенту" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="X8o4cGhYfXcVZGWHw0Np-7" target="X8o4cGhYfXcVZGWHw0Np-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-16" value="6. СМС-сообщение" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="X8o4cGhYfXcVZGWHw0Np-9" target="X8o4cGhYfXcVZGWHw0Np-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-17" value="7. Визит в отделение" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="X8o4cGhYfXcVZGWHw0Np-2" target="X8o4cGhYfXcVZGWHw0Np-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-18" value="8. Запрос ставки по email" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="X8o4cGhYfXcVZGWHw0Np-3" target="X8o4cGhYfXcVZGWHw0Np-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-19" value="9. Получение запроса" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="X8o4cGhYfXcVZGWHw0Np-10" target="X8o4cGhYfXcVZGWHw0Np-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-20" value="10. Запрос данных о кредитном риске" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="X8o4cGhYfXcVZGWHw0Np-4" target="X8o4cGhYfXcVZGWHw0Np-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-21" value="11. Анализ риска в АБС" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="X8o4cGhYfXcVZGWHw0Np-5" target="X8o4cGhYfXcVZGWHw0Np-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-22" value="12. Ответ с данными по email" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="X8o4cGhYfXcVZGWHw0Np-5" target="X8o4cGhYfXcVZGWHw0Np-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-23" value="13. Расчет ставки в Excel" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="X8o4cGhYfXcVZGWHw0Np-4" target="X8o4cGhYfXcVZGWHw0Np-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="810" />
+              <mxPoint x="200" y="810" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-24" value="14. Отправка ставки по email" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="X8o4cGhYfXcVZGWHw0Np-10" target="X8o4cGhYfXcVZGWHw0Np-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-25" value="15. Создание депозита в АБС" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="X8o4cGhYfXcVZGWHw0Np-3" target="X8o4cGhYfXcVZGWHw0Np-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="570" y="260" />
+              <mxPoint x="570" y="680" />
+              <mxPoint x="435" y="680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X8o4cGhYfXcVZGWHw0Np-26" value="16. Загрузка документов в АБС" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="X8o4cGhYfXcVZGWHw0Np-3" target="X8o4cGhYfXcVZGWHw0Np-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="260" />
+              <mxPoint x="680" y="740" />
+              <mxPoint x="435" y="740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
